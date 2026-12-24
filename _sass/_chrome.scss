@@ -525,15 +525,10 @@ body {
 
     li {
       counter-increment: ol-counter;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: flex-start;
-      column-gap: 0.6rem;
       margin-bottom: 0.25rem;
       line-height: 1.7;
 
       ol, ul {
-        flex-basis: 100%;
         padding-left: 1rem;
         margin-top: 0.25rem;
         margin-bottom: 0;
@@ -541,8 +536,8 @@ body {
 
       &::before {
         content: counters(ol-counter, ".");
-        flex-shrink: 0;
-        margin-top: 0.2em;
+        margin-right: 0.6rem;
+        vertical-align: 0.15em;
         min-width: 1.6em;
         height: 1.6em;
         padding: 0 0.5em;
@@ -553,7 +548,7 @@ body {
         font-size: 0.8em;
         font-weight: 700;
         font-family: 'JetBrains Mono', monospace;
-        display: flex;
+        display: inline-flex;
         align-items: center;
         justify-content: center;
         white-space: nowrap;
